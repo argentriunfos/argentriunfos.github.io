@@ -1,0 +1,74 @@
+Fotos Dr. Eduardo L. Gutierrez (Grupo de Quimica Inorganica, INTEQUI, CONICET-UNSL) - Premio CCDC (Cambridge Crystallographic Data Centre)
+XXI Reunion Anual de la Asociacion Argentina de Cristalografia (AACr), Salon Blanco de la Municipalidad de Rio Cuarto, 18-20 nov 2026
+Bajadas el 8 dic 2026. Uso editorial: citar "INTEQUI (CONICET-UNSL)" en la placa.
+Las fotos del evento son todas de la comunicacion institucional del INTEQUI y traen su marca de agua (logos CONICET/UNSL/INTEQUI y una "(c)" transparente).
+No hay versiones mas grandes publicadas: son chicas (720-1440 px). Ninguna llega a 1200 de ancho salvo la grupal de colegios (no bajada) y los graficos.
+
+gutierrez-recibe-premio-ccdc.jpg | 1080x1350 (vertical, formato placa IG) | INTEQUI | Gutierrez (der., remera negra) recibe el diploma del CCDC de manos de un integrante de la AACr (camisa roja, no identificado en la nota), frente al escenario del Salon Blanco; abajo, banda disenada con logo CCDC "Eduardo L. Gutierrez" y logo XXI Reunion AACr
+  Nota: https://intequi-unsl.conicet.gov.ar/reunion-anual-de-cristalografia-activa-participacion-del-grupo-de-quimica-inorganica-del-intequi/
+  Imagen: https://intequi-unsl.conicet.gov.ar/wp-content/uploads/sites/88/2026/11/Diseno-sin-titulo-34.jpg
+
+gutierrez-junto-a-su-poster.jpg | 720x890 (vertical; es el maximo publicado) | INTEQUI (la usa tambien El Diario de las Universidades) | Gutierrez sonriente, anteojos, credencial "Eduardo Luciano Gutierrez", junto a su poster "Eremophilanes from Senecio neaei var. neaei: structural elucidation, absolute configuration determination and antimicrobial activity" con el logo XXI Reunion AACr Rio Cuarto
+  Nota: https://intequi-unsl.conicet.gov.ar/el-doctor-eduardo-gutierrez-distinguido-con-el-premio-ccdc-del-reino-unido/
+  Imagen: https://intequi-unsl.conicet.gov.ar/wp-content/uploads/sites/88/2026/12/INTEQUI-%C2%A9-10.jpg
+  Misma foto en: https://eldiariodelasuniversidades.com.ar/wp-content/uploads/2026/12/INTEQUI-%C2%A9-10.jpg
+
+aacr-2026-foto-grupal-rio-cuarto.jpg | 1018x627 | INTEQUI | foto grupal de los participantes de la XXI Reunion AACr en el Salon Blanco, con placa "XXI Reunion Anual de la AACr - 18 al 20 noviembre 2026 - Rio Cuarto, Cordoba"
+  Nota: https://intequi-unsl.conicet.gov.ar/reunion-anual-de-cristalografia-activa-participacion-del-grupo-de-quimica-inorganica-del-intequi/
+  Imagen: https://intequi-unsl.conicet.gov.ar/wp-content/uploads/sites/88/2026/11/Diseno-sin-titulo-35.jpg
+
+senecio-neaei-planta-estudiada.jpg | 576x432 (chica) | INTEQUI | el arbusto silvestre Senecio neaei en flor (flores amarillas), la planta de la que sacaron los dos compuestos estudiados
+  Nota: https://intequi-unsl.conicet.gov.ar/el-doctor-eduardo-gutierrez-distinguido-con-el-premio-ccdc-del-reino-unido/
+  Imagen: https://intequi-unsl.conicet.gov.ar/wp-content/uploads/sites/88/2026/12/Diseno-sin-titulo-36.jpg
+
+ccdc-logo.png | 2400x800 (fondo blanco) + ccdc-logo.svg (vectorial, escala a cualquier tamano) | sitio oficial del CCDC | logo del Cambridge Crystallographic Data Centre. El PNG lo genere yo a partir del SVG oficial
+  Pagina: https://www.ccdc.cam.ac.uk/
+  Imagen: https://www.ccdc.cam.ac.uk/media/logo-63497a0632403.svg
+
+estructura-cristalina-ejemplo-mercury.png | 2076x1920 (PNG con fondo transparente) | Wikimedia Commons - Ben Mills, DOMINIO PUBLICO | celda unidad del trifluoruro de antimonio con elipsoides termicos, render de Mercury (el programa de visualizacion del CCDC). Es una estructura GENERICA ilustrativa, NO la del trabajo de Gutierrez
+  Pagina: https://commons.wikimedia.org/wiki/File:Antimony-trifluoride-unit-cell-1970-CM-3D-ellipsoids.png
+  Imagen: https://upload.wikimedia.org/wikipedia/commons/9/95/Antimony-trifluoride-unit-cell-1970-CM-3D-ellipsoids.png
+
+Otra que vi y no baje: alumnos finalistas del Concurso de Crecimiento de Cristales (actividad de la misma reunion), 1440x914: https://intequi-unsl.conicet.gov.ar/wp-content/uploads/sites/88/2026/11/INTEQUI-%C2%A9-9.jpg
+
+
+=== SEGUNDA FUENTE DEL PREMIO ===
+
+Fuente 2 (oficial): sitio del INTEQUI (CONICET-UNSL), dos notas de su Area de Comunicacion Institucional (por Daniel Toledo):
+
+a) "El doctor Eduardo Gutierrez distinguido con el 'Premio CCDC' del Reino Unido"
+   https://intequi-unsl.conicet.gov.ar/el-doctor-eduardo-gutierrez-distinguido-con-el-premio-ccdc-del-reino-unido/
+   Dice:
+   - Nombre del premio: "Premio CCDC", otorgado por el Cambridge Crystallographic Data Centre (CCDC), organizacion cientifica del Reino Unido.
+     "El Premio distingue investigaciones originales en cristalografia quimica y quimica estructural."
+   - Categoria: la nota NO nombra una categoria (no dice si es premio a poster, a presentacion oral, etc.).
+   - Donde: XXI Reunion Anual de la AACr, 18 al 20 de noviembre, Rio Cuarto.
+   - Por que: el CCDC destaco el uso de la Cambridge Structural Database (CSD) en una investigacion interinstitucional sobre el arbusto
+     silvestre Senecio neaei, buscando potenciales agentes antimicrobianos. Caracterizaron la estructura de dos nuevos productos naturales
+     de la familia de los eremofilanos y usaron la CSD para encontrar moleculas ya reportadas y parecidas estructuralmente con actividad
+     antimicrobiana conocida. Cita de Gutierrez: "La novedad de esta propuesta fue lo que nos valio la distincion".
+   - Colaboran: Grupo de Quimica Inorganica del INTEQUI; Grupo de Quimica Estructural e Ingenieria Cristalina (Florencia Di Salvo,
+     INQUIMAE UBA-CONICET); investigadores de la Universidad Nacional de la Patagonia San Juan Bosco (Comodoro Rivadavia).
+   - El grupo accede a la CSD gracias al programa FAIRE (Frank H. Allen International Research and Education) del CCDC.
+
+b) "Reunion Anual de Cristalografia: Activa participacion del Grupo de Quimica Inorganica del INTEQUI"
+   https://intequi-unsl.conicet.gov.ar/reunion-anual-de-cristalografia-activa-participacion-del-grupo-de-quimica-inorganica-del-intequi/
+   Dice: Gutierrez "recibio el 'Premio CCDC', otorgado por el Cambridge Crystallographic Data Centre (CCDC), en reconocimiento a su
+   trabajo destacado, y que hizo uso de la Cambridge Structural Database (CSD)". Epigrafe: "Dr. Eduardo Gutierrez (derecha) recibe el
+   reconocimiento por la presentacion de su trabajo". Agrega que la reunion fue en el Salon Blanco de la Municipalidad de Rio Cuarto, con
+   aval de la Facultad de Ciencias Exactas de la UNRC, y fue declarada de Interes Legislativo por el Concejo Deliberante (Res. 432/26).
+
+OJO - independencia: NO es una fuente independiente en sentido estricto. El texto de El Diario de las Universidades es practicamente
+copia del comunicado del INTEQUI (mismos parrafos y citas), o sea que ambas salen del instituto donde trabaja Gutierrez. Ademas el
+presidente de la AACr (Carlos Lopez) es el director del INTEQUI. Lo que si suma: la nota (b) y la foto del diploma con el logo del CCDC.
+
+Lo que busque y NO confirma:
+- CCDC (https://www.ccdc.cam.ac.uk/community/awardsandsponsorship/): su pagina de premios y patrocinios no lista (todavia) ningun premio
+  en la reunion de la AACr 2026 ni a Gutierrez. Solo lista premios en reuniones LACA (ej. 2024 Montevideo, Juan Manuel Rey, UBA).
+- IUCr: hay una entrevista a Gutierrez de 2025 (https://www.iucr.org/news/newsletter/volume-33/number-2/dr-eduardo-l.-gutierrez-interview)
+  por OTRO premio: el "IUCr Journals Short Presentation Prize - Structural Chemistry" en LACA V (Costa Rica, 2022). No confundir.
+- Fecha de la reunion: una resolucion de la Fac. de Exactas de la UNRC (Res. 488/2025, https://www.exa.unrc.edu.ar/wp-content/uploads/2025/12/Res.488-2025-CD.pdf)
+  la habia programado para el 23-25 de septiembre de 2026; las notas del INTEQUI y la placa oficial del evento dicen 18-20 de noviembre 2026
+  (se habra reprogramado). Usar 18-20 de noviembre.
+- No encontre nota en el sitio de la UNSL, CONICET San Luis ni de la propia AACr. Si se quiere una fuente de verdad externa: escribirle al CCDC
+  o a la AACr, o esperar la actualizacion de la pagina de premios del CCDC.
